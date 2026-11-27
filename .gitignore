@@ -1,0 +1,23 @@
+# installed dependencies (recreated by setup.sh)
+node_modules/
+venv/
+.venv/
+*-env/
+__pycache__/
+*.pyc
+# build outputs and caches
+artifacts/
+cache/
+typechain-types/
+build/
+dist/
+target/
+# generated at run time
+logs/
+figures_final/
+circuits/ptau/
+circuits/scan_*/z.zkey
+# local secrets
+.env
+.env.*
+!.env.example

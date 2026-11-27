@@ -1,0 +1,151 @@
+Category,Sub_Category,Parameter,Metric,Value_Mean,Value_Std,Unit,Source/Note
+Plonk,Base,ConstraintsMultiplicative,Value,806,-,Count,circom non-linear constraints
+Plonk,Base,wit_gen,Mean,28.02,-,ms,Real SnarkJS 3x
+Plonk,Base,prove,Mean,3080.55,-,ms,Real SnarkJS 3x
+Plonk,Base,verify,Mean,329.99,-,ms,Real SnarkJS 3x
+Plonk,Base,pk_b,Size,7685132,-,Bytes,getsize
+Plonk,Base,vk_b,Size,2039,-,Bytes,getsize
+Plonk,Base,proof_b,Size,2247,-,Bytes,getsize
+Plonk,Base,wit_b,Size,26028,-,Bytes,getsize
+Plonk,Base,pub_b,Size,104,-,Bytes,getsize
+DCP-ABE,N=1,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=1,enc,Mean,67.09,-,ms,Real Java Maven
+DCP-ABE,N=1,dec,Mean,37.95,-,ms,Real Java Maven
+DCP-ABE,N=1,pk_b,Mean,253.00,-,Bytes,Real Java Maven
+DCP-ABE,N=1,sk_b,Mean,138.00,-,Bytes,Real Java Maven
+DCP-ABE,N=1,ct_b,Mean,1526.00,-,Bytes,Real Java Maven
+DCP-ABE,N=3,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=3,enc,Mean,221.43,-,ms,Real Java Maven
+DCP-ABE,N=3,dec,Mean,87.40,-,ms,Real Java Maven
+DCP-ABE,N=3,pk_b,Mean,759.00,-,Bytes,Real Java Maven
+DCP-ABE,N=3,sk_b,Mean,396.00,-,Bytes,Real Java Maven
+DCP-ABE,N=3,ct_b,Mean,2691.00,-,Bytes,Real Java Maven
+DCP-ABE,N=5,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=5,enc,Mean,358.29,-,ms,Real Java Maven
+DCP-ABE,N=5,dec,Mean,151.51,-,ms,Real Java Maven
+DCP-ABE,N=5,pk_b,Mean,1265.00,-,Bytes,Real Java Maven
+DCP-ABE,N=5,sk_b,Mean,654.00,-,Bytes,Real Java Maven
+DCP-ABE,N=5,ct_b,Mean,3733.00,-,Bytes,Real Java Maven
+DCP-ABE,N=10,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=10,enc,Mean,700.02,-,ms,Real Java Maven
+DCP-ABE,N=10,dec,Mean,306.31,-,ms,Real Java Maven
+DCP-ABE,N=10,pk_b,Mean,2530.00,-,Bytes,Real Java Maven
+DCP-ABE,N=10,sk_b,Mean,1299.00,-,Bytes,Real Java Maven
+DCP-ABE,N=10,ct_b,Mean,6548.00,-,Bytes,Real Java Maven
+DCP-ABE,N=20,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=20,enc,Mean,1405.47,-,ms,Real Java Maven
+DCP-ABE,N=20,dec,Mean,585.63,-,ms,Real Java Maven
+DCP-ABE,N=20,pk_b,Mean,5070.00,-,Bytes,Real Java Maven
+DCP-ABE,N=20,sk_b,Mean,2599.00,-,Bytes,Real Java Maven
+DCP-ABE,N=20,ct_b,Mean,13088.00,-,Bytes,Real Java Maven
+DCP-ABE,N=50,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=50,enc,Mean,3407.57,-,ms,Real Java Maven
+DCP-ABE,N=50,dec,Mean,1392.22,-,ms,Real Java Maven
+DCP-ABE,N=50,pk_b,Mean,12690.00,-,Bytes,Real Java Maven
+DCP-ABE,N=50,sk_b,Mean,6499.00,-,Bytes,Real Java Maven
+DCP-ABE,N=50,ct_b,Mean,39908.00,-,Bytes,Real Java Maven
+DCP-ABE,N=100,setup,Mean,184.14,-,ms,Real Java Maven
+DCP-ABE,N=100,enc,Mean,6601.58,-,ms,Real Java Maven
+DCP-ABE,N=100,dec,Mean,2803.86,-,ms,Real Java Maven
+DCP-ABE,N=100,pk_b,Mean,25390.00,-,Bytes,Real Java Maven
+DCP-ABE,N=100,sk_b,Mean,12999.00,-,Bytes,Real Java Maven
+DCP-ABE,N=100,ct_b,Mean,108608.00,-,Bytes,Real Java Maven
+RSA Acc,N=10,add Time,Mean,12.36,5.54,ms,Real Python
+RSA Acc,N=10,ver Time,Mean,17.05,2.00,ms,Real Python
+RSA Acc,N=10,del Time,Mean,23.68,12.44,ms,Real Python
+RSA Acc,N=10,wit Time,Mean,152.60,25.28,ms,Real Python
+RSA Acc,N=10,MemPeak,Size,0.01,-,MB,tracemalloc
+RSA Acc,N=20,add Time,Mean,12.86,5.32,ms,Real Python
+RSA Acc,N=20,ver Time,Mean,16.70,1.49,ms,Real Python
+RSA Acc,N=20,del Time,Mean,18.25,9.55,ms,Real Python
+RSA Acc,N=20,wit Time,Mean,287.92,23.59,ms,Real Python
+RSA Acc,N=20,MemPeak,Size,0.01,-,MB,tracemalloc
+RSA Acc,N=50,add Time,Mean,22.75,6.64,ms,Real Python
+RSA Acc,N=50,ver Time,Mean,17.10,1.27,ms,Real Python
+RSA Acc,N=50,del Time,Mean,17.71,8.78,ms,Real Python
+RSA Acc,N=50,wit Time,Mean,702.64,38.09,ms,Real Python
+RSA Acc,N=50,MemPeak,Size,0.01,-,MB,tracemalloc
+RSA Acc,N=100,add Time,Mean,16.42,9.77,ms,Real Python
+RSA Acc,N=100,ver Time,Mean,16.88,2.54,ms,Real Python
+RSA Acc,N=100,del Time,Mean,24.93,9.29,ms,Real Python
+RSA Acc,N=100,wit Time,Mean,1296.58,52.07,ms,Real Python
+RSA Acc,N=100,MemPeak,Size,0.02,-,MB,tracemalloc
+RSA Acc,N=200,add Time,Mean,10.77,5.68,ms,Real Python
+RSA Acc,N=200,ver Time,Mean,16.11,0.71,ms,Real Python
+RSA Acc,N=200,del Time,Mean,24.00,20.35,ms,Real Python
+RSA Acc,N=200,wit Time,Mean,2438.96,59.29,ms,Real Python
+RSA Acc,N=200,MemPeak,Size,0.04,-,MB,tracemalloc
+RSA Acc,N=500,add Time,Mean,10.96,1.93,ms,Real Python
+RSA Acc,N=500,ver Time,Mean,16.18,0.93,ms,Real Python
+RSA Acc,N=500,del Time,Mean,25.72,14.35,ms,Real Python
+RSA Acc,N=500,wit Time,Mean,5945.40,124.08,ms,Real Python
+RSA Acc,N=500,MemPeak,Size,0.11,-,MB,tracemalloc
+RSA Acc,N=1000,add Time,Mean,16.85,2.22,ms,Real Python
+RSA Acc,N=1000,ver Time,Mean,16.35,0.74,ms,Real Python
+RSA Acc,N=1000,del Time,Mean,26.99,19.44,ms,Real Python
+RSA Acc,N=1000,wit Time,Mean,11553.35,16.05,ms,Real Python
+RSA Acc,N=1000,MemPeak,Size,0.18,-,MB,tracemalloc
+RSA Acc,N=2000,add Time,Mean,9.79,0.78,ms,Real Python
+RSA Acc,N=2000,ver Time,Mean,15.37,0.30,ms,Real Python
+RSA Acc,N=2000,del Time,Mean,21.55,9.89,ms,Real Python
+RSA Acc,N=2000,wit Time,Mean,23282.83,30.55,ms,Real Python
+RSA Acc,N=2000,MemPeak,Size,0.42,-,MB,tracemalloc
+RSA Acc,N=5000,add Time,Mean,14.40,0.00,ms,Real Python
+RSA Acc,N=5000,ver Time,Mean,14.82,0.00,ms,Real Python
+RSA Acc,N=5000,del Time,Mean,50.52,0.00,ms,Real Python
+RSA Acc,N=5000,wit Time,Mean,57978.92,0.00,ms,Real Python
+RSA Acc,N=5000,MemPeak,Size,1.23,-,MB,tracemalloc
+RSA Acc,N=10000,add Time,Mean,17.46,0.00,ms,Real Python
+RSA Acc,N=10000,ver Time,Mean,14.58,0.00,ms,Real Python
+RSA Acc,N=10000,del Time,Mean,57.58,0.00,ms,Real Python
+RSA Acc,N=10000,wit Time,Mean,115046.90,0.00,ms,Real Python
+RSA Acc,N=10000,MemPeak,Size,1.94,-,MB,tracemalloc
+RSA Acc,Fixed,Root Size,Size,256,-,Bytes,2048-bit
+RSA Acc,Fixed,Witness Size,Size,256,-,Bytes,2048-bit
+ScaleScan,C=1001,Prove,Mean,2733.71,-,ms,SnarkJS Plonk prove
+ScaleScan,C=1001,OnchainGas,Mean,290859,-,Gas,estimate_gas view verifier
+ScaleScan,C=1001,call_ok,Check,True,-,bool,must be True
+ScaleScan,C=1001,G16_OnchainGas,Mean,228467,-,Gas,estimate_gas groth16 verifier
+ScaleScan,C=1001,G16_call_ok,Check,True,-,bool,groth16 view sim
+ScaleScan,C=2001,Prove,Mean,5011.87,-,ms,SnarkJS Plonk prove
+ScaleScan,C=2001,OnchainGas,Mean,292345,-,Gas,estimate_gas view verifier
+ScaleScan,C=2001,call_ok,Check,True,-,bool,must be True
+ScaleScan,C=2001,G16_OnchainGas,Mean,228479,-,Gas,estimate_gas groth16 verifier
+ScaleScan,C=2001,G16_call_ok,Check,True,-,bool,groth16 view sim
+ScaleScan,C=4001,Prove,Mean,9726.75,-,ms,SnarkJS Plonk prove
+ScaleScan,C=4001,OnchainGas,Mean,292968,-,Gas,estimate_gas view verifier
+ScaleScan,C=4001,call_ok,Check,True,-,bool,must be True
+ScaleScan,C=4001,G16_OnchainGas,Mean,228479,-,Gas,estimate_gas groth16 verifier
+ScaleScan,C=4001,G16_call_ok,Check,True,-,bool,groth16 view sim
+E2E,did,Gas,Mean,30104,7960,Gas,real tx or estimate view
+E2E,did,Time,Mean,7.91,1.03,ms,Hardhat
+E2E,did,Chain Storage,Size,64,-,Bytes,contract state
+E2E,issue,Gas,Mean,103573,70448,Gas,real tx or estimate view
+E2E,issue,Time,Mean,7.82,0.22,ms,Hardhat
+E2E,issue,Chain Storage,Size,256,-,Bytes,contract state
+E2E,verify,Gas,Mean,294634,0,Gas,real tx or estimate view
+E2E,verify,Time,Mean,0.00,0.00,ms,Hardhat
+E2E,verify,Chain Storage,Size,0,-,Bytes,contract state
+E2E,verify,call_ok,Check,True,-,bool,view verifier simulation
+E2E,verify_hybrid,Gas,Mean,57372,2,Gas,real tx or estimate view
+E2E,verify_hybrid,Time,Mean,0.00,0.00,ms,Hardhat
+E2E,verify_hybrid,Chain Storage,Size,32,-,Bytes,contract state
+E2E,audit,Gas,Mean,119981,6840,Gas,real tx or estimate view
+E2E,audit,Time,Mean,8.72,1.14,ms,Hardhat
+E2E,audit,Chain Storage,Size,128,-,Bytes,contract state
+E2E,cross_init,Gas,Mean,43425,17442,Gas,real tx or estimate view
+E2E,cross_init,Time,Mean,7.59,0.70,ms,Hardhat
+E2E,cross_init,Chain Storage,Size,32,-,Bytes,contract state
+E2E,cross_conf,Gas,Mean,26656,430,Gas,real tx or estimate view
+E2E,cross_conf,Time,Mean,12007.74,1.48,ms,Hardhat
+E2E,cross_conf,Chain Storage,Size,32,-,Bytes,contract state
+E2E,delete,Gas,Mean,72829,8960,Gas,real tx or estimate view
+E2E,delete,Time,Mean,8.94,1.25,ms,Hardhat
+E2E,delete,Chain Storage,Size,0,-,Bytes,contract state
+E2E,verify_g16,Gas,Mean,228479,0,Gas,real tx or estimate view
+E2E,verify_g16,Time,Mean,0.00,0.00,ms,Hardhat
+E2E,verify_g16,Chain Storage,Size,0,-,Bytes,contract state
+E2E,verify_g16,call_ok,Check,True,-,bool,view verifier simulation
+System,Throughput,TPS pure,Calc,8.49,-,tx/s,30M/12s/gas
+System,Throughput,TPS hybrid,Calc,43.58,-,tx/s,30M/12s/gas
+System,Throughput,TPS groth16,Calc,10.94,-,tx/s,30M/12s/gas

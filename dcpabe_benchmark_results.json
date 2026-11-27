@@ -1,0 +1,9 @@
+[
+  {"n": 1, "setup_ms": 184.14, "auth_ms": 42.67, "keygen_ms": 49.14, "enc_ms": 67.09, "dec_ms": 37.95, "gp_bytes": 886, "pk_bytes": 253, "sk_bytes": 138, "ct_bytes": 1526},
+  {"n": 3, "setup_ms": 184.14, "auth_ms": 128.59, "keygen_ms": 140.98, "enc_ms": 221.43, "dec_ms": 87.40, "gp_bytes": 886, "pk_bytes": 759, "sk_bytes": 396, "ct_bytes": 2691},
+  {"n": 5, "setup_ms": 184.14, "auth_ms": 149.34, "keygen_ms": 369.15, "enc_ms": 358.29, "dec_ms": 151.51, "gp_bytes": 886, "pk_bytes": 1265, "sk_bytes": 654, "ct_bytes": 3733},
+  {"n": 10, "setup_ms": 184.14, "auth_ms": 254.24, "keygen_ms": 448.06, "enc_ms": 700.02, "dec_ms": 306.31, "gp_bytes": 886, "pk_bytes": 2530, "sk_bytes": 1299, "ct_bytes": 6548},
+  {"n": 20, "setup_ms": 184.14, "auth_ms": 489.62, "keygen_ms": 933.62, "enc_ms": 1405.47, "dec_ms": 585.63, "gp_bytes": 886, "pk_bytes": 5070, "sk_bytes": 2599, "ct_bytes": 13088},
+  {"n": 50, "setup_ms": 184.14, "auth_ms": 1221.14, "keygen_ms": 2177.23, "enc_ms": 3407.57, "dec_ms": 1392.22, "gp_bytes": 886, "pk_bytes": 12690, "sk_bytes": 6499, "ct_bytes": 39908},
+  {"n": 100, "setup_ms": 184.14, "auth_ms": 2240.07, "keygen_ms": 4238.20, "enc_ms": 6601.58, "dec_ms": 2803.86, "gp_bytes": 886, "pk_bytes": 25390, "sk_bytes": 12999, "ct_bytes": 108608}
+]

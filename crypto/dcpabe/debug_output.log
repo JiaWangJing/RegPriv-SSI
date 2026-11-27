@@ -1,0 +1,351 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------< [0;36msg.edu.ntu.sce.sands.crypto:dcpabe[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding DCPABE 1.2.0[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/jia/regpriv-ssi/crypto/dcpabe/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] Copying 1 resource
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:compile[m [1m(default-compile)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;34mINFO[m] Compiling 20 source files to /home/jia/regpriv-ssi/crypto/dcpabe/target/classes
+[[1;34mINFO[m] /home/jia/regpriv-ssi/crypto/dcpabe/src/main/java/sg/edu/ntu/sce/sands/crypto/utility/Utility.java: /home/jia/regpriv-ssi/crypto/dcpabe/src/main/java/sg/edu/ntu/sce/sands/crypto/utility/Utility.java使用或覆盖了已过时的 API。
+[[1;34mINFO[m] /home/jia/regpriv-ssi/crypto/dcpabe/src/main/java/sg/edu/ntu/sce/sands/crypto/utility/Utility.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] Copying 2 resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.8.1:testCompile[m [1m(default-testCompile)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;34mINFO[m] Compiling 8 source files to /home/jia/regpriv-ssi/crypto/dcpabe/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mdcpabe[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /home/jia/regpriv-ssi/crypto/dcpabe/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running sg.edu.ntu.sce.sands.crypto.dcpabe.EndToEndCPABETest
+
+================================================================================
+🔹 [终极调试] VC:iss=Regulator|sub=Alice|age=25|role=Verifier|hash=0xabc123
+================================================================================
+
+[1/6] GlobalParameters setup (160-bit)...
+      • Security level: 160-bit
+      • Pairing curve: Type A (default)
+
+[2/6] Authority setup:
+      • Authority ID: RegulatoryAgency
+      • Managed attrs: RoleVerifier, AgeGE18, DeptCS
+   🔓 Authority Public Keys:
+      • Class: java.util.HashMap
+      • Internal fields (13):
+      • [Reflection skipped: Unable to make field private static final long java.util.HashMap.serialVersionUID accessible: module java.base does not "opens java.util" to unnamed module @719cd484]
+      • Subscribed to public keys: ✅
+
+[3/6] User KeyGen:
+      • User ID: Alice
+      • Requested attrs: RoleVerifier, AgeGE18, DeptCS
+        ✓ Key for 'RoleVerifier' generated
+        ✓ Key for 'AgeGE18' generated
+        ✓ Key for 'DeptCS' generated
+   🔐 Generated Private Keys:
+      • User ID: (internal)
+      • Attribute keys:
+        ✓ DeptCS:
+            • Class: PersonalKey
+            • key:  (122B): 61 b5 a7 35 52 70 3f 98 bb ac 8e 33 e1 ee 26 8e cc ...
+        ✓ RoleVerifier:
+            • Class: PersonalKey
+            • key:  (122B): 7b c6 a9 ee d8 1e a9 fc e4 b5 00 3d a6 32 1a 94 25 ...
+        ✓ AgeGE18:
+            • Class: PersonalKey
+            • key:  (122B): 4a 9b 0e cf ef e2 a9 62 b5 8e 9e 98 60 9f ab 58 30 ...
+
+[4/6] Access policy:
+      • Expression: "and RoleVerifier or AgeGE18 DeptCS"
+      • Format: Prefix Polish Notation (and/or + space)
+   📋 Parsed Policy Structure:
+      • MSP Matrix:
+        RoleVerifier: [  1  1]
+        AgeGE18: [  0 -1]
+        DeptCS: [  0 -1]
+      • Dimensions: 3 rows × 2 cols
+      • Attribute mapping (rho):
+        - Row 0 → RoleVerifier
+        - Row 1 → AgeGE18
+        - Row 2 → DeptCS
+
+[5/6] Encryption:
+      • Semantic payload: "VC:iss=Regulator|sub=Alice|age=25|role=Verifier|hash=0xabc123"
+
+      📦 Original Message:
+        Payload bytes (122B):
+      1a 6f 6e ba ee cd 19 b3 33 fa e3 85 6d 6a 99 df
+      42 f8 50 89 0c 82 f5 e2 fc 20 1b 32 3b 3f 16 1d
+      ad 65 48 cd ca 52 0b 57 fc 16 18 1f a6 4f b9 d1
+      c5 75 47 4e 7e ae 86 72 d7 2f 15 16 d2 2c 63 3b
+      ff 51 ed d7 5e f3 1e 26 bd ea 0d b8 53 3b 30 7b
+      ac 57 ea 81 eb f0 01 96 d8 4d 21 ff 52 e7 33 ad
+      1f 3b 75 55 6e 82 e2 ac c4 57 34 07 e5 28 7b 0c
+      45 f7 74 e1 03 d8 e1 4c a1 f3
+      ASCII preview: ".on.....3...mj..B.P...... .2;?...eH..R.W.....O...uGN~..r./...,c;.Q..^..&....S;0{.W.......M!.R.3..;uUn....W4..({.E.t....L.."
+
+      🔐 Ciphertext Output:
+   🔒 Encrypted result:
+      • Class: sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext
+      • toString(): sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext@6a5fc7f7
+      • Internal components (6):
+        - serialVersionUID: 1
+        - c0:  (122B): 0a 4d f0 9b ff f7 3e 79 28 a9 a8 bf 5e 78 c5 c8 43 ...
+        - c1: [[B@1e643faf, [B@6e8dacdf, [B@7a79be86]
+        - c2: [[B@34ce8af7, [B@b684286, [B@880ec60]
+        - c3: [[B@3f3afe78, [B@7f63425a, [B@36d64342]
+        - accessStructure: and RoleVerifier or AgeGE18 DeptCS
+      • Encryption time: 208 ms
+
+[6/6] Decryption:
+
+      📦 Decrypted Message:
+        Payload bytes (122B):
+      1a 6f 6e ba ee cd 19 b3 33 fa e3 85 6d 6a 99 df
+      42 f8 50 89 0c 82 f5 e2 fc 20 1b 32 3b 3f 16 1d
+      ad 65 48 cd ca 52 0b 57 fc 16 18 1f a6 4f b9 d1
+      c5 75 47 4e 7e ae 86 72 d7 2f 15 16 d2 2c 63 3b
+      ff 51 ed d7 5e f3 1e 26 bd ea 0d b8 53 3b 30 7b
+      ac 57 ea 81 eb f0 01 96 d8 4d 21 ff 52 e7 33 ad
+      1f 3b 75 55 6e 82 e2 ac c4 57 34 07 e5 28 7b 0c
+      45 f7 74 e1 03 d8 e1 4c a1 f3
+      ASCII preview: ".on.....3...mj..B.P...... .2;?...eH..R.W.....O...uGN~..r./...,c;.Q..^..&....S;0{.W.......M!.R.3..;uUn....W4..({.E.t....L.."
+      • Decryption time: 80 ms
+
+🔍 Verification:
+      • Original length: 122B
+      • Decrypted length: 122B
+      • Length match: ✅
+      • Byte-by-byte match: ✅ YES
+
+✅ [测试通过] 语义: "VC:iss=Regulator|sub=Alice|age=25|role=Verifier|hash=0xabc123"
+================================================================================
+
+================================================================================
+🔹 [终极调试] Minimal test: single attribute
+================================================================================
+
+[1/6] GlobalParameters setup (160-bit)...
+      • Security level: 160-bit
+      • Pairing curve: Type A (default)
+
+[2/6] Authority setup:
+      • Authority ID: Auth1
+      • Managed attrs: AttrA
+   🔓 Authority Public Keys:
+      • Class: java.util.HashMap
+      • Internal fields (13):
+      • [Reflection skipped: Unable to make field private static final long java.util.HashMap.serialVersionUID accessible: module java.base does not "opens java.util" to unnamed module @719cd484]
+      • Subscribed to public keys: ✅
+
+[3/6] User KeyGen:
+      • User ID: User1
+      • Requested attrs: AttrA
+        ✓ Key for 'AttrA' generated
+   🔐 Generated Private Keys:
+      • User ID: (internal)
+      • Attribute keys:
+        ✓ AttrA:
+            • Class: PersonalKey
+            • key:  (124B): 00 c2 5e 2a a0 33 d7 dc dd 65 f6 c3 bd f0 7f 49 4a ...
+
+[4/6] Access policy:
+      • Expression: "AttrA"
+      • Format: Prefix Polish Notation (and/or + space)
+   📋 Parsed Policy Structure:
+      • MSP Matrix:
+        AttrA: [  1]
+      • Dimensions: 1 rows × 1 cols
+      • Attribute mapping (rho):
+        - Row 0 → AttrA
+
+[5/6] Encryption:
+      • Semantic payload: "Minimal test: single attribute"
+
+      📦 Original Message:
+        Payload bytes (124B):
+      00 64 d4 e3 33 ce 4a d6 ab 7b 17 f7 16 81 73 3d
+      06 7c 45 fd 87 c6 c6 67 22 92 67 0c f5 48 79 54
+      af 81 28 fc 1c 02 34 68 05 f2 94 fd d3 32 3b bb
+      12 9d 6e 9b de 8b 15 c5 ba 46 45 d1 e2 86 00 7c
+      3b 84 d9 54 79 85 59 c3 24 42 46 97 e8 23 40 b0
+      fe 0d 38 f4 69 50 27 fb 5e 0b 80 9d 57 5e db 38
+      7a dd 12 ef 1a b4 be ba e8 35 aa 0f 3f 20 26 2f
+      fc 87 75 20 b5 52 e2 7f d7 c2 5e 42
+      ASCII preview: ".d..3.J..{....s=.|E....g".g..HyT..(...4h.....2;...n......FE....|;..Ty.Y.$BF..#@...8.iP'.^...W^.8z........5..? &/..u .R....^B"
+
+      🔐 Ciphertext Output:
+   🔒 Encrypted result:
+      • Class: sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext
+      • toString(): sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext@edf4efb
+      • Internal components (6):
+        - serialVersionUID: 1
+        - c0:  (124B): 00 6a a1 0c be 2e 5b 05 97 8c a3 39 20 e7 74 71 cc ...
+        - c1: [[B@2f7a2457]
+        - c2: [[B@566776ad]
+        - c3: [[B@6108b2d7]
+        - accessStructure: AttrA
+      • Encryption time: 61 ms
+
+[6/6] Decryption:
+
+      📦 Decrypted Message:
+        Payload bytes (124B):
+      00 64 d4 e3 33 ce 4a d6 ab 7b 17 f7 16 81 73 3d
+      06 7c 45 fd 87 c6 c6 67 22 92 67 0c f5 48 79 54
+      af 81 28 fc 1c 02 34 68 05 f2 94 fd d3 32 3b bb
+      12 9d 6e 9b de 8b 15 c5 ba 46 45 d1 e2 86 00 7c
+      3b 84 d9 54 79 85 59 c3 24 42 46 97 e8 23 40 b0
+      fe 0d 38 f4 69 50 27 fb 5e 0b 80 9d 57 5e db 38
+      7a dd 12 ef 1a b4 be ba e8 35 aa 0f 3f 20 26 2f
+      fc 87 75 20 b5 52 e2 7f d7 c2 5e 42
+      ASCII preview: ".d..3.J..{....s=.|E....g".g..HyT..(...4h.....2;...n......FE....|;..Ty.Y.$BF..#@...8.iP'.^...W^.8z........5..? &/..u .R....^B"
+      • Decryption time: 48 ms
+
+🔍 Verification:
+      • Original length: 124B
+      • Decrypted length: 124B
+      • Length match: ✅
+      • Byte-by-byte match: ✅ YES
+
+✅ [测试通过] 语义: "Minimal test: single attribute"
+================================================================================
+
+================================================================================
+🔹 [终极调试] Complex policy: a AND (d OR (b AND c))
+================================================================================
+
+[1/6] GlobalParameters setup (160-bit)...
+      • Security level: 160-bit
+      • Pairing curve: Type A (default)
+
+[2/6] Authority setup:
+      • Authority ID: Auth2
+      • Managed attrs: a, b, c, d
+   🔓 Authority Public Keys:
+      • Class: java.util.HashMap
+      • Internal fields (13):
+      • [Reflection skipped: Unable to make field private static final long java.util.HashMap.serialVersionUID accessible: module java.base does not "opens java.util" to unnamed module @719cd484]
+      • Subscribed to public keys: ✅
+
+[3/6] User KeyGen:
+      • User ID: User2
+      • Requested attrs: a, d
+        ✓ Key for 'a' generated
+        ✓ Key for 'd' generated
+   🔐 Generated Private Keys:
+      • User ID: (internal)
+      • Attribute keys:
+        ✓ a:
+            • Class: PersonalKey
+            • key:  (124B): 01 c8 d3 f0 33 3f 73 b4 a4 0e c5 6d 93 7e ca cb 8e ...
+        ✓ d:
+            • Class: PersonalKey
+            • key:  (124B): 01 9b 0c 51 f6 b1 e5 08 ea 07 bd ff 1f 2f 8a 04 63 ...
+
+[4/6] Access policy:
+      • Expression: "and a or d and b c"
+      • Format: Prefix Polish Notation (and/or + space)
+   📋 Parsed Policy Structure:
+      • MSP Matrix:
+        a: [  1  1  0]
+        d: [  0 -1  0]
+        b: [  0 -1  1]
+        c: [  0  0 -1]
+      • Dimensions: 4 rows × 3 cols
+      • Attribute mapping (rho):
+        - Row 0 → a
+        - Row 1 → d
+        - Row 2 → b
+        - Row 3 → c
+
+[5/6] Encryption:
+      • Semantic payload: "Complex policy: a AND (d OR (b AND c))"
+
+      📦 Original Message:
+        Payload bytes (124B):
+      01 b1 eb 39 3a a6 65 7d 0c 3a 1a a7 71 31 98 f2
+      95 c4 8a ad fb e7 0d 60 47 8e ba a3 0d 3c e6 c3
+      97 16 7a 87 cd d9 72 1d 97 0f 5a 06 73 15 44 81
+      ff 0f 06 8e f1 a9 18 6d d2 9f ca f9 df b2 00 06
+      23 c0 57 40 1e 83 8c 39 6e 8c bf 0b 68 68 07 bf
+      28 2d 43 1e 45 35 91 9b 0b 3a b3 01 e0 ce dc 15
+      fd 29 0b 11 14 ea cf ae 3c 01 e6 0b ad 3b ed cc
+      31 05 d8 13 49 55 e0 9a 8e ff 42 51
+      ASCII preview: "...9:.e}.:..q1.........`G....<....z...r...Z.s.D........m........#.W@...9n...hh..(-C.E5...:.......)......<....;..1...IU....BQ"
+
+      🔐 Ciphertext Output:
+   🔒 Encrypted result:
+      • Class: sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext
+      • toString(): sg.edu.ntu.sce.sands.crypto.dcpabe.Ciphertext@1554909b
+      • Internal components (6):
+        - serialVersionUID: 1
+        - c0:  (124B): 01 a3 47 1f b2 d4 37 5f 3f a7 b5 a8 c5 f4 d0 8c 58 ...
+        - c1: [[B@6bf256fa, [B@6cd8737, [B@22f71333, [B@13969fbe]
+        - c2: [[B@6aaa5eb0, [B@3498ed, [B@1a407d53, [B@3d8c7aca]
+        - c3: [[B@5ebec15, [B@21bcffb5, [B@380fb434, [B@668bc3d5]
+        - accessStructure: and a or d and b c
+      • Encryption time: 263 ms
+
+[6/6] Decryption:
+
+      📦 Decrypted Message:
+        Payload bytes (124B):
+      01 b1 eb 39 3a a6 65 7d 0c 3a 1a a7 71 31 98 f2
+      95 c4 8a ad fb e7 0d 60 47 8e ba a3 0d 3c e6 c3
+      97 16 7a 87 cd d9 72 1d 97 0f 5a 06 73 15 44 81
+      ff 0f 06 8e f1 a9 18 6d d2 9f ca f9 df b2 00 06
+      23 c0 57 40 1e 83 8c 39 6e 8c bf 0b 68 68 07 bf
+      28 2d 43 1e 45 35 91 9b 0b 3a b3 01 e0 ce dc 15
+      fd 29 0b 11 14 ea cf ae 3c 01 e6 0b ad 3b ed cc
+      31 05 d8 13 49 55 e0 9a 8e ff 42 51
+      ASCII preview: "...9:.e}.:..q1.........`G....<....z...r...Z.s.D........m........#.W@...9n...hh..(-C.E5...:.......)......<....;..1...IU....BQ"
+      • Decryption time: 58 ms
+
+🔍 Verification:
+      • Original length: 124B
+      • Decrypted length: 124B
+      • Length match: ✅
+      • Byte-by-byte match: ✅ YES
+
+✅ [测试通过] 语义: "Complex policy: a AND (d OR (b AND c))"
+================================================================================
+
+🔹 [负向测试] 属性不足应解密失败
+      Original message (124B):
+      00 33 d9 6b b3 96 70 33 4e 62 ee 90 be cb 75 62
+      45 e9 3f 9c 08 46 67 d5 11 f6 41 43 7b d3 dc 2d
+      cd 91 8f 9f 4d 13 3d c1 8b 4f b3 f6 12 27 d7 41
+      cf 41 67 c7 60 c6 79 fd 6a 34 56 31 54 1e 00 1d
+      79 1d 2f e2 e8 2e ff 78 81 9b e3 80 7c 6c 66 ae
+      d5 af 4b bd c8 97 a0 63 41 5d 47 1f b3 15 12 cc
+      b2 00 ec b7 4f 9b cd 71 38 cf e8 48 4b 17 48 2e
+      af 7f cc c1 65 0a 71 dc d5 35 50 cf
+      ASCII preview: ".3.k..p3Nb....ubE.?..Fg...AC{..-....M.=..O...'.A.Ag.`.y.j4V1T...y./....x....|lf...K....cA]G.........O..q8..HK.H.....e.q..5P."
+   ✅ 负向测试通过: 抛出异常 IllegalArgumentException（预期）
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.825 sec
+
+Results :
+
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  7.994 s
+[[1;34mINFO[m] Finished at: 2026-06-04T12:35:10+08:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

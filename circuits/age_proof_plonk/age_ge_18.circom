@@ -1,0 +1,1 @@
+pragma circom 2.0.0;template R(){signal input age;signal input vh;signal input nf;signal output o;signal a;a<==age-18;signal d[806];d[0]<==a*vh+nf;for(var i=1;i<806;i++){d[i]<==d[i-1]*d[i-1]+a+vh+nf;}o<==d[805];}component main{public[vh,nf]}=R();
